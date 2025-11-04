@@ -1,2 +1,0 @@
-# .py
-tugas proyek 
